@@ -1,0 +1,4 @@
+interface interfaceVolar
+{
+    string Volar();
+}
